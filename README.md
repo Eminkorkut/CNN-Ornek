@@ -2,6 +2,8 @@
 
 Bu proje, **Evrişimsel Sinir Ağları (CNN)** kullanarak retina görüntülerinden diyabetik retinopati seviyelerini sınıflandırmayı amaçlayan bir **eğitim materyalidir**.
 
+📦 **Veri Seti Kaynağı:** [Kaggle - Diabetic Retinopathy](https://www.kaggle.com/datasets/shajinrp/diabetic-retinopathy)
+
 ## 📚 Proje Yapısı
 
 ```
@@ -12,11 +14,30 @@ CNN-Ornek/
 │   ├── Moderate/              # Orta DR
 │   ├── Severe/                # Şiddetli DR
 │   └── Proliferate_DR/        # Proliferatif DR
+├── images/                    # README için EDA görselleri
 ├── cnn_diabetic_retinopathy.ipynb  # Ana eğitim notebook
 ├── README.md                  # Bu dosya
 ├── LICENSE                    # MIT Lisansı
 └── .gitignore                 # Git için hariç tutulan dosyalar
 ```
+
+---
+
+## 📊 Keşifsel Veri Analizi (EDA)
+
+### Sınıf Dağılımı
+
+Veri setimiz **dengesiz** bir dağılıma sahip. En az örnek Moderate (395), en çok örnek Proliferate_DR (1089) sınıfında.
+
+![Sınıf Dağılımı](images/sinif_dagilimi.png)
+
+### Örnek Görüntüler
+
+Her sınıftan örnek retina fundus görüntüleri:
+
+![Örnek Görüntüler](images/ornek_goruntuler.png)
+
+---
 
 ## 🎯 Sınıflar ve Görüntü Sayıları
 
@@ -193,7 +214,7 @@ pip install torch torchvision numpy pandas matplotlib seaborn scikit-learn pillo
 
 ## 🚀 Kullanım
 
-1. Dataset klasörünü bu dizine koyun
+1. Repoyu klonlayın (Dataset dahil)
 2. `cnn_diabetic_retinopathy.ipynb` notebook'unu açın
 3. Hücreleri sırasıyla çalıştırın
 
